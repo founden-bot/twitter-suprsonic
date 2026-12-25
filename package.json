@@ -1,0 +1,56 @@
+{
+  "name": "twitter-suprsonic",
+  "version": "0.1.0",
+  "description": "Download public X (Twitter) videos as MP4 or MP3/M4A, inspect video metadata, transcribe audio, and generate SRT/VTT subtitles from Node.js. Zero runtime dependencies, no X API key, no cookies, no proxies.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "bin": {
+    "twitter-suprsonic": "bin/cli.js"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "bin/cli.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.*js"
+  },
+  "keywords": [
+    "twitter",
+    "x",
+    "x-video",
+    "twitter-video-downloader",
+    "x-video-downloader",
+    "twitter-video-api",
+    "x-video-api",
+    "tweet-video",
+    "twitter-mp4",
+    "twitter-mp3",
+    "twitter-transcript",
+    "video-downloader",
+    "nodejs",
+    "suprsonic"
+  ],
+  "homepage": "https://suprsonic.ai/twitter-video-downloader?utm_source=twitter-suprsonic&utm_medium=npm",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/founden-bot/twitter-suprsonic.git"
+  },
+  "bugs": {
+    "url": "https://github.com/founden-bot/twitter-suprsonic/issues"
+  },
+  "author": "Suprsonic <support@suprsonic.ai>"
+}

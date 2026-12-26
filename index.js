@@ -3,23 +3,35 @@
  * Zero runtime dependencies: runs on Node 18+ fetch with no X developer API key, no cookies, no headless browser, and no proxies.
  */
 
-import { createWriteStream } from "node:fs";
+import { createWriteStream, readFileSync } from "node:fs";
 import { mkdir } from "node:fs/promises";
+import { homedir } from "node:os";
 import { basename, join } from "node:path";
 import { Readable } from "node:stream";
 import { pipeline } from "node:stream/promises";
 
-export const VERSION = "0.1.0";
+export const VERSION = "0.1.2";
 export const DEFAULT_BASE_URL = "https://suprsonic.ai";
 export const KEY_URL =
   "https://suprsonic.ai/get-api-key?utm_source=twitter-suprsonic&utm_medium=npm";
 
 const USER_AGENT = `twitter-suprsonic/${VERSION}`;
 
+function savedKey() {
+  try {
+    const root = (process.env.XDG_CONFIG_HOME || "").trim() || join(homedir(), ".config");
+    return readFileSync(join(root, "suprsonic", "key"), "utf8").trim();
+  } catch {
+    return "";
+  }
+}
+
 function resolveKey(apiKey) {
-  const key = (apiKey ?? process.env.SUPRSONIC_API_KEY ?? "").trim();
+  const key = (apiKey ?? process.env.SUPRSONIC_API_KEY ?? savedKey()).trim();
   if (!key) {
-    throw new Error(`Set SUPRSONIC_API_KEY or pass { apiKey }. Get 25 free credits (no card): ${KEY_URL}`);
+    throw new Error(
+      `Run \`npx suprsonic-ai-sdk login\` or \`uvx suprsonic login\` (25 free credits, no card, saves ~/.config/suprsonic/key), set SUPRSONIC_API_KEY, or pass { apiKey }. Key page: ${KEY_URL}`,
+    );
   }
   return key;
 }

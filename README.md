@@ -102,3 +102,20 @@ npx twitter-suprsonic https://x.com/SpaceX/status/1845442658397049011 --subtitle
 Works on public X / Twitter video posts (and also supports YouTube, TikTok, Instagram Reels, Facebook, and 1,000+ other sites). Protected accounts, deleted posts, and image-only posts return a clear error and cost 0 credits.
 
 Made by [Suprsonic](https://suprsonic.ai/twitter-video-downloader?utm_source=twitter-suprsonic&utm_medium=npm), MIT licensed, not affiliated with X Corp.
+
+## Run in Docker (`linux/amd64` & `linux/arm64`)
+
+Run from any server, Mac, Linux host, or CI pipeline with zero Node setup or proxies:
+
+```bash
+docker run --rm \
+  -v "$PWD/videos:/videos" \
+  -e SUPRSONIC_API_KEY="omk_your_key" \
+  suprsonicai/twitter-video-downloader "https://x.com/user/status/1800000000000000000" --out /videos
+```
+
+- **Docker Hub:** `suprsonicai/twitter-video-downloader:latest`
+- **GHCR:** `ghcr.io/founden-bot/twitter-suprsonic:latest`
+- **Browser tool:** [suprsonic.ai/twitter-video-downloader](https://suprsonic.ai/twitter-video-downloader?utm_source=dockerhub&utm_medium=twitter_video_downloader)
+- **Free API key (25 credits, no card):** [suprsonic.ai/get-api-key](https://suprsonic.ai/get-api-key?utm_source=dockerhub&utm_medium=twitter-video-downloader)
+- **Pro Annual Pass ($290 for 24,000 non-expiring credits):** [suprsonic.ai/get-api-key?buy_pack=annual_pro_290](https://suprsonic.ai/get-api-key?buy_pack=annual_pro_290&utm_source=dockerhub&utm_medium=twitter-video-downloader)

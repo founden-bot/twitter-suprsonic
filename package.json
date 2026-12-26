@@ -1,6 +1,6 @@
 {
   "name": "twitter-suprsonic",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "description": "Download public X (Twitter) videos as MP4 or MP3/M4A, inspect video metadata, transcribe audio, and generate SRT/VTT subtitles from Node.js. Zero runtime dependencies, no X API key, no cookies, no proxies.",
   "license": "MIT",
   "type": "module",

@@ -10,7 +10,7 @@ import { basename, join } from "node:path";
 import { Readable } from "node:stream";
 import { pipeline } from "node:stream/promises";
 
-export const VERSION = "0.1.2";
+export const VERSION = "0.1.3";
 export const DEFAULT_BASE_URL = "https://suprsonic.ai";
 export const KEY_URL =
   "https://suprsonic.ai/get-api-key?utm_source=twitter-suprsonic&utm_medium=npm";

@@ -95,7 +95,7 @@ npx twitter-suprsonic https://x.com/SpaceX/status/1845442658397049011 --subtitle
 | Generate SRT / WebVTT subtitles | 2 credits | First 10 min (+1 cr per extra 2 min) |
 | Protected, deleted, or failed request | **0 credits** | Failed calls are never billed |
 
-25 credits are free on email confirmation. Non-expiring one-time credit packs start at **$9 for 500 credits** (~166 videos) and **$25 for 2,000 credits** (~666 videos), with no monthly subscription ([see plans and packs](https://suprsonic.ai/plans?utm_source=twitter-suprsonic&utm_medium=npm)).
+25 credits are free on email confirmation. One-time credit packs, valid for 12 months, start at **$9 for 500 credits** (~166 videos) and **$25 for 2,000 credits** (~666 videos), with no monthly subscription ([see plans and packs](https://suprsonic.ai/plans?utm_source=twitter-suprsonic&utm_medium=npm)).
 
 ## Scope
 
@@ -118,7 +118,7 @@ docker run --rm \
 - **GHCR:** `ghcr.io/founden-bot/twitter-suprsonic:latest`
 - **Browser tool:** [suprsonic.ai/twitter-video-downloader](https://suprsonic.ai/twitter-video-downloader?utm_source=dockerhub&utm_medium=twitter_video_downloader)
 - **Free API key (25 credits, no card):** [suprsonic.ai/get-api-key](https://suprsonic.ai/get-api-key?utm_source=dockerhub&utm_medium=twitter-video-downloader)
-- **Pro Annual Pass ($290 for 24,000 non-expiring credits):** [suprsonic.ai/get-api-key?buy_pack=annual_pro_290](https://suprsonic.ai/get-api-key?buy_pack=annual_pro_290&utm_source=dockerhub&utm_medium=twitter-video-downloader)
+- **Pro Annual Pass ($290 for 24,000 credits valid for 12 months):** [suprsonic.ai/get-api-key?buy_pack=annual_pro_290](https://suprsonic.ai/get-api-key?buy_pack=annual_pro_290&utm_source=dockerhub&utm_medium=twitter-video-downloader)
 
 ## 1-Click Login, Official MCP OCI Containers & Self-Serve Pricing
 

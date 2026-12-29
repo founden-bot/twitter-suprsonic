@@ -1,4 +1,4 @@
-# X / Twitter Video Download API for Node.js
+# X (Twitter) Video Download API for Python and Node.js
 
 `twitter-suprsonic` downloads public X (Twitter) video posts from Node.js servers as MP4 (720p/1080p) or audio-only MP3/M4A, transcribes videos directly from the post URL, and generates SRT/WebVTT subtitles.
 
@@ -15,6 +15,28 @@ const res = await downloadTwitterVideo("https://x.com/SpaceX/status/184544265839
   outputDir: "./videos",
 });
 console.log(res.savedPath, res.downloadUrl);
+```
+
+## In Python
+
+```python
+import os
+import requests
+
+video = requests.post(
+    "https://suprsonic.ai/v1/video/download",
+    headers={"Authorization": f"Bearer {os.environ['SUPRSONIC_API_KEY']}"},
+    json={"url": "https://x.com/SpaceX/status/1845442658397049011", "quality": "720"},
+    timeout=180,
+).json()["data"]
+print(video["filename"], video["download_url"])  # the MP4, behind a link that works for an hour
+```
+
+`"format": "mp3"` or `"m4a"` gives the sound alone. [`examples/download.py`](examples/download.py) does the whole job with nothing to
+install: it waits for a long video, saves the file and says why when one is refused.
+
+```bash
+python examples/download.py "https://x.com/SpaceX/status/1845442658397049011"
 ```
 
 ## Install
